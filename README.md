@@ -1,60 +1,56 @@
-# Hi, I'm Aadya 👋
+# Aadya Madgula
 
-I build practical software at the intersection of full-stack engineering, responsible AI, and decision-support systems. I care about clear product thinking, explainable behavior, reliable tests, and making technical tradeoffs visible.
+Software engineering student building backend, data, and infrastructure systems.
 
-## Featured projects
+I focus on reliable pipelines, databases, APIs, distributed processing, and systems that can be measured—not just demonstrated. My projects emphasize clean architecture, automated tests, reproducibility, failure handling, and explicit engineering tradeoffs.
 
-| Project | What it demonstrates | Links |
-| --- | --- | --- |
-| **Policy Evidence Engine** | Evidence provenance, temporal status, contradiction detection, and responsible research workflows | [Live website](https://aadya1245.github.io/policy-evidence-engine/) · [Code](https://github.com/aadya1245/policy-evidence-engine) |
-| **Internship Pathway Recommender** | Explainable ranking, scenario simulation, fairness-aware comparison, and deterministic testing | [Live website](https://aadya1245.github.io/internship-pathway-recommender/) · [Code](https://github.com/aadya1245/internship-pathway-recommender) |
-| **Academic Recovery Planner** | Constraint-aware scheduling, recovery planning, and transparent optimization tradeoffs | [Live website](https://aadya1245.github.io/academic-recovery-planner/) · [Code](https://github.com/aadya1245/academic-recovery-planner) |
-| **Rotation Index** | Interactive catalog UX with search, filtering, sorting, ratings, and saved favorites | [Live website](https://aadya1245.github.io/rotation-index/) · [Code](https://github.com/aadya1245/rotation-index) |
-| **Application Tracker** | Full-stack architecture with React, TypeScript, Express, and SQLite | [Code](https://github.com/aadya1245/app-tracker) |
-| **Investment Outcomes Simulation** | Reproducible Monte Carlo modeling, percentile analysis, deterministic randomness, and automated tests | [Code](https://github.com/aadya1245/investment-outcomes-simulation) |
+## Selected engineering work
 
-## What I'm building next
+### [Distributed Job Analytics Pipeline](https://github.com/aadya1245/distributed-job-analytics-pipeline)
 
-I am deliberately focusing on a small number of deep, polished projects instead of many unfinished repositories.
+Production-minded ingestion and analytics system for heterogeneous job-posting data.
 
-### Flagship applications
+- Validates, normalizes, and deduplicates records across sources
+- Persists analytical data in PostgreSQL and exposes it through FastAPI
+- Includes Docker Compose, automated tests, CI, and indexed analytical queries
+- Roadmap: ingestion observability, Alembic migrations, Spark processing, and Pandas/Spark benchmarks
 
-- **Multi-Agent Research Assistant** — source-grounded research, agent orchestration, citations, evaluation, and human review.
-- **AI Code Reviewer** — repository-aware analysis, actionable review comments, security checks, and measurable precision.
-- **AI Health Research Platform** — medical-literature discovery, evidence grading, source traceability, and careful uncertainty communication.
-- **AI Interview Coach** — adaptive practice sessions, structured feedback, progress analytics, and privacy-conscious data handling.
-- **Campus Navigator** — accessible campus routing, building discovery, live updates, and student-focused navigation.
-- **Personal Search Engine** — private search across personal documents with permissions, ranking, and source-grounded answers.
-- **AI Career Coach** — skills analysis, career planning, application support, and explainable recommendations.
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Docker` `GitHub Actions`
 
-### Systems
+### [Investment Outcomes Simulation](https://github.com/aadya1245/investment-outcomes-simulation)
 
-- **Distributed File Storage** — replication, consistency, recovery, integrity verification, and operational observability.
-- **Distributed Job Queue** — durable delivery, retries, idempotency, observability, and failure recovery.
-- **Mini Search Engine** — crawling, indexing, ranking, query evaluation, and relevance testing.
+Reproducible Monte Carlo engine for comparing long-term investment outcomes using deterministic randomness, percentile analysis, and automated tests.
 
-### AI and machine learning
+`JavaScript` `Monte Carlo simulation` `Statistical analysis` `Testing`
 
-- **LLM Evaluation Platform** — versioned datasets, automated graders, human review, regression tracking, and cost/latency analysis.
-- **Research Paper Explorer** — semantic discovery, citation graphs, evidence extraction, and reproducible summaries.
-- **Medical Evidence Engine** — clinical-question structuring, evidence comparison, provenance, and transparent confidence reporting.
+### [Policy Evidence Engine](https://github.com/aadya1245/policy-evidence-engine)
 
-### Product experiments
+Evidence-analysis application centered on source provenance, temporal status, contradiction detection, and auditable research workflows.
 
-- **Spotify AI Playlist Generator** — preference-aware playlist creation with explainable recommendations and feedback loops.
-- **AI Recipe Generator** — constraint-aware recipes based on ingredients, allergies, nutrition goals, and user feedback.
-- **Smart Expense Tracker** — transaction categorization, budget insights, anomaly detection, and privacy-first analytics.
-- **Habit Analytics Dashboard** — longitudinal habit tracking, behavioral trends, experiments, and meaningful progress metrics.
+`JavaScript` `Information retrieval` `Evidence provenance` `Testing`
 
-Each completed project will include a live website when appropriate, architecture documentation, automated tests, CI/CD, Docker support, API documentation, and a clear discussion of engineering tradeoffs.
+### [Internship Pathway Recommender](https://github.com/aadya1245/internship-pathway-recommender)
 
-## Engineering priorities
+Deterministic decision-support system with explainable ranking, scenario comparison, and fairness-aware evaluation.
 
-- Full-stack JavaScript and TypeScript
-- Python APIs and applied AI
-- Responsible, explainable decision systems
-- Testing, CI/CD, documentation, and deployment
-- Distributed systems and information retrieval
+`JavaScript` `Decision systems` `Explainability` `Testing`
+
+## Current direction
+
+I am developing a focused systems portfolio around four problems:
+
+1. Data ingestion and distributed transformation
+2. Analytical storage, data modeling, and query performance
+3. Retrieval systems with rigorous evaluation
+4. Networking, concurrency, caching, and persistence
+
+## Engineering principles
+
+- Make failure modes visible and test them.
+- Measure performance before claiming improvement.
+- Prefer reproducible systems over one-off demos.
+- Document architecture and tradeoffs for the next engineer.
+- Treat privacy, security, and observability as design concerns.
 
 ## Contact
 
